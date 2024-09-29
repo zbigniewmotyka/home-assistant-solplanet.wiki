@@ -23,8 +23,8 @@ Response:
       "etd": 10, // Energy today (divide by 10 to get in kWh)
       "eto": 100000, // Energy total (divide by 10 get in kWh)
       "err": 0, // Error code
-      "cmv": "V0.0.0", // TBD
-      "mty": 13, // TBD
+      "cmv": "V0.0.0", // Protocol version
+      "mty": 13, // Field describing inverter functionality. Map needed to understand.
       "model": "ASW10KH-T1" // Inverter model
     }
   ],
