@@ -71,7 +71,7 @@ Response:
     534,
     587
   ],
-  "ipv": [ // MPPT current (divide by 10 to get in A)
+  "ipv": [ // MPPT current (divide by 100 to get in A)
     0,
     0
   ],
