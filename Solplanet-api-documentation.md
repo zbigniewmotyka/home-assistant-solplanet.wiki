@@ -141,8 +141,8 @@ Response:
   "ppv": 0, // PV Power [W]
   "etdpv": 10, // PV Energy today (divide by 10 to get in kWh)
   "etopv": 100000, // PV Energy total (divide by 10 to get in kWh)
-  "cst": 5,
-  "bst": 1,
+  "cst": 5, // Communication status (10 = normal, 11 = virtual battery, other codes mean failure)
+  "bst": 1, // Battery status (1 = idle, 2 = charging, 3 = discharging, 4 = failure, other codes mean "battery not available")
   "eb1": 65535,
   "wb1": 65535,
   "vb": 0, // Battery voltage (divide by 100 to get in V)
