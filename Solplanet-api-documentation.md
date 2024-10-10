@@ -78,3 +78,93 @@ Response:
   "str": [] // TBD
 }
 ```
+
+## Battery information
+
+Request:
+```
+GET http://IP:8484/getdev.cgi?device=4
+```
+
+Response:
+```
+{
+  "isn": "AABBCCDDEEFFGGHH", // Inverter serial number
+  "stu_r": 2,
+  "type": 0,
+  "mod_r": 0,
+  "muf": 0,
+  "mod": 0,
+  "num": 0,
+  "fir_r": 0,
+  "charging": 1,
+  "charge_max": 100,
+  "discharge_max": 10,
+  "battery": {
+    "bid": 0,
+    "devtype": "",
+    "manufactoty": "",
+    "partno": "",
+    "model1sn": "",
+    "model2sn": "",
+    "model3sn": "",
+    "model4sn": "",
+    "model5sn": "",
+    "model6sn": "",
+    "model7sn": "",
+    "model8sn": "",
+    "modeltotal": 0,
+    "monomertotoal": 0,
+    "monomerinmodel": 0,
+    "ratedvoltage": 0,
+    "capacity": 0,
+    "hardwarever": "V0.0",
+    "softwarever": "V0.0"
+  }
+}
+```
+
+## Battery data
+
+Request:
+
+```
+GET http://IP:8484/getdevdata.cgi?device=4&sn=AABBCCDDEEFFGGHH
+```
+
+Response:
+
+```
+{
+  "flg": 1,
+  "tim": "20240929140144",
+  "ppv": 0,
+  "etdpv": 10,
+  "etopv": 100000,
+  "cst": 5,
+  "bst": 1,
+  "eb1": 65535,
+  "wb1": 65535,
+  "vb": 0,
+  "cb": 0,
+  "pb": 0,
+  "tb": 0,
+  "soc": 0,
+  "soh": 0,
+  "cli": 0,
+  "clo": 0,
+  "ebi": 0,
+  "ebo": 0,
+  "eaci": 0,
+  "eaco": 0,
+  "vesp": 2408,
+  "cesp": 0,
+  "fesp": 0,
+  "pesp": 0,
+  "rpesp": 0,
+  "etdesp": 0,
+  "etoesp": 0,
+  "charge_ac_td": 0,
+  "charge_ac_to": 0
+}
+````
