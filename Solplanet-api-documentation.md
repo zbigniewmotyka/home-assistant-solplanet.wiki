@@ -162,9 +162,9 @@ Response:
   "fesp": 0, // EPS/UPS Frequency (divide by 100 to get in Hz)
   "pesp": 0, // EPS/UPS Power [W]
   "rpesp": 0, // EPS/UPS Reactive power [VAR]
-  "etdesp": 0, // --- TO CONFIRM ---: EPS/USP Energy today (divide by 10 to get in kWh)
-  "etoesp": 0, // --- TO CONFIRM ---:EPS/USP Energy total (divide by 10 to get in kWh)
-  "charge_ac_td": 0,
-  "charge_ac_to": 0
+  "etdesp": 0, // --- TO CONFIRM ---: EPS/UPS Energy today (divide by 10 to get in kWh)
+  "etoesp": 0, // --- TO CONFIRM ---: EPS/UPS Energy total (divide by 10 to get in kWh)
+  "charge_ac_td": 0, // --- TO CONFIRM ---: AC energy today (divide by 10 to get in kWh)
+  "charge_ac_to": 0 // --- TO CONFIRM ---: AC energy total (divide by 10 to get in kWh)
 }
 ````
