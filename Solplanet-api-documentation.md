@@ -145,16 +145,16 @@ Response:
   "bst": 1,
   "eb1": 65535,
   "wb1": 65535,
-  "vb": 0,
-  "cb": 0,
-  "pb": 0,
-  "tb": 0,
-  "soc": 0,
-  "soh": 0,
-  "cli": 0,
-  "clo": 0,
-  "ebi": 0,
-  "ebo": 0,
+  "vb": 0, // Battery voltage (divide by 100 to get in V)
+  "cb": 0, // Battery current (divide by 10 to get in A)
+  "pb": 0, // Battery power [W]
+  "tb": 0, // Battery temperature (divide by 10 to get in Celsius)
+  "soc": 0, // State of charge [%]
+  "soh": 0, // State of health [%]
+  "cli": 0, // Current limit for charging (divide by 10 to get in A)
+  "clo": 0, // Current limit for discharging (divide by 10 to get in A)
+  "ebi": 0, // Battery energy for charging (divide by 10 to get in kWh)
+  "ebo": 0, // Battery energy for discharging (divide by 10 to get in kWh)
   "eaci": 0,
   "eaco": 0,
   "vesp": 2408,
