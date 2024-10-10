@@ -14,8 +14,8 @@ Response:
     {
       "isn": "AABBCCDDEEFFGGHH", // Device serial number
       "add": 3, // Modbus address
-      "safety": 83, // TBD
-      "rate": 10000, // TBD
+      "safety": 83,
+      "rate": 10000,
       "msw": "11111", // Master software version
       "ssw": "V000-11111-22", // Slave software version
       "tsw": "N/A", // Security software version
@@ -44,18 +44,18 @@ Response:
 
 ```
 {
-  "flg": 0, // TBD
+  "flg": 0,
   "tim": "20240929140144", // Current timestamp
   "tmp": 240, // Inverter temperature (divide by 10 to get in Celsius degree)
   "fac": 5002, // AC Frequency (divide by 100 to get in Hz)
-  "pac": 0, // AC Power
-  "sac": 53, // AC Apparent Power
-  "qac": 57, // AC Reactive/Complex Power
+  "pac": 0, // AC Power [W]
+  "sac": 53, // AC Apparent Power [VA]
+  "qac": 57, // AC Reactive/Complex Power [var]
   "eto": 100000, // Energy total (divide by 10 to get in kWh)
   "etd": 10, // Energy today (divide by 10 to get in kWh)
-  "hto": 6, // Total working hours
+  "hto": 6, // Total working hours [h]
   "pf": 100, // Power factor (divide by 100)
-  "wan": 0, // TBD
+  "wan": 0,
   "err": 0, // Error code
   "vac": [ // AC voltage for phases (divide by 10 to get in V)
     2301,
@@ -75,7 +75,7 @@ Response:
     0,
     0
   ],
-  "str": [] // TBD
+  "str": []
 }
 ```
 
@@ -137,10 +137,10 @@ Response:
 ```
 {
   "flg": 1,
-  "tim": "20240929140144",
-  "ppv": 0,
-  "etdpv": 10,
-  "etopv": 100000,
+  "tim": "20240929140144", // Current timestamp
+  "ppv": 0, // PV Power [W]
+  "etdpv": 10, // PV Energy today (divide by 10 to get in kWh)
+  "etopv": 100000, // PV Energy total (divide by 10 to get in kWh)
   "cst": 5,
   "bst": 1,
   "eb1": 65535,
@@ -157,13 +157,13 @@ Response:
   "ebo": 0, // Battery energy for discharging (divide by 10 to get in kWh)
   "eaci": 0,
   "eaco": 0,
-  "vesp": 2408,
-  "cesp": 0,
-  "fesp": 0,
-  "pesp": 0,
-  "rpesp": 0,
-  "etdesp": 0,
-  "etoesp": 0,
+  "vesp": 2408, // EPS/UPS voltage (divide by 10 to get in V)
+  "cesp": 0, // EPS/UPS current (divide by 10 to get in A)
+  "fesp": 0, // EPS/UPS Frequency (divide by 100 to get in Hz)
+  "pesp": 0, // EPS/UPS Power [W]
+  "rpesp": 0, // EPS/UPS Reactive power [VAR]
+  "etdesp": 0, // --- TO CONFIRM ---: EPS/USP Energy today (divide by 10 to get in kWh)
+  "etoesp": 0, // --- TO CONFIRM ---:EPS/USP Energy total (divide by 10 to get in kWh)
   "charge_ac_td": 0,
   "charge_ac_to": 0
 }
