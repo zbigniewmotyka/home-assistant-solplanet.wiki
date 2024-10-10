@@ -143,8 +143,8 @@ Response:
   "etopv": 100000, // PV Energy total (divide by 10 to get in kWh)
   "cst": 5, // Communication status (10 = normal, 11 = virtual battery, other codes mean failure)
   "bst": 1, // Battery status (1 = idle, 2 = charging, 3 = discharging, 4 = failure, other codes mean "battery not available")
-  "eb1": 65535,
-  "wb1": 65535,
+  "eb1": 65535, // Battery error code (65535 mean no error)
+  "wb1": 65535, // Battery warning code (65535 mean no warning)
   "vb": 0, // Battery voltage (divide by 100 to get in V)
   "cb": 0, // Battery current (divide by 10 to get in A)
   "pb": 0, // Battery power [W]
@@ -155,8 +155,8 @@ Response:
   "clo": 0, // Current limit for discharging (divide by 10 to get in A)
   "ebi": 0, // Battery energy for charging (divide by 10 to get in kWh)
   "ebo": 0, // Battery energy for discharging (divide by 10 to get in kWh)
-  "eaci": 0,
-  "eaco": 0,
+  "eaci": 0, // --- TO CONFIRM ---: AC energy for charging (divide by 10 to get in kWh)
+  "eaco": 0, // --- TO CONFIRM ---: AC energy for discharging (divide by 10 to get in kWh)
   "vesp": 2408, // EPS/UPS voltage (divide by 10 to get in V)
   "cesp": 0, // EPS/UPS current (divide by 10 to get in A)
   "fesp": 0, // EPS/UPS Frequency (divide by 100 to get in Hz)
