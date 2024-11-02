@@ -1,5 +1,7 @@
 Sensors provided by this integration:
 
+# Inverter
+
 | Sensor                      | Unit | Description                                                                                       |
 | --------------------------- | ---- | ------------------------------------------------------------------------------------------------- |
 | Error code                  |      | Indicates any faults or issues detected in the inverter.                                          |
@@ -20,7 +22,7 @@ Sensors provided by this integration:
 | MPPT {n} current            | A    | Shows the current at the Maximum Power Point Tracking (MPPT) for channel {n}.                     |
 | MPPT {n} power              | W    | Indicates the power output at the Maximum Power Point Tracking (MPPT) for channel {n}.            |
 
-## Battery
+# Battery
 
 | Sensor                         | Unit | Description                                                                                                        |
 | ------------------------------ | ---- | ------------------------------------------------------------------------------------------------------------------ |
