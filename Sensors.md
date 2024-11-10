@@ -22,6 +22,16 @@ Sensors provided by this integration:
 | MPPT {n} current            | A    | Shows the current at the Maximum Power Point Tracking (MPPT) for channel {n}.                     |
 | MPPT {n} power              | W    | Indicates the power output at the Maximum Power Point Tracking (MPPT) for channel {n}.            |
 
+# Meter
+
+| Sensor                | Unit | Description                                                                                       |
+| --------------------- | ---- | ------------------------------ |
+| Grid energy in today  | kWh  | Energy taken from grid today.  |
+| Grid energy in total  | kWh  | Energy taken from grid total.  |
+| Grid energy out today | kWh  | Energy returned to grid today. |
+| Grid energy out total | kWh  | Energy returned to grid total. |
+| Grid power            | W    | Current power on grid.         |
+
 # Battery
 
 | Sensor                         | Unit | Description                                                                                                        |
