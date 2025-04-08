@@ -15,6 +15,8 @@ To help diagnose issues with the **Solplanet** integration, you can enable debug
 4. On the Solplanet integration page, click the **“Enable debug logging”** button.  
    This will immediately start detailed logging for the integration.
 
+![obraz](https://github.com/user-attachments/assets/ff7a6eb2-18c0-413b-8545-53f333d2cc69)
+
 5. Reproduce the issue or wait for the event you want to investigate.
 
 6. When you're done, click **“Disable debug logging”** on the same page.
