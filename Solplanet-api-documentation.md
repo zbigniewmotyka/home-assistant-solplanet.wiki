@@ -1,3 +1,9 @@
+# Modbus
+
+Registry list: 
+[MB001_ASW.GEN-Modbus-en_V2.1.4-5.pdf](https://github.com/user-attachments/files/21190909/MB001_ASW.GEN-Modbus-en_V2.1.4-5.pdf)
+
+
 # Getting device information
 
 ## Inverter information
